@@ -1,5 +1,5 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-11-28 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-11-29 · URL별 최신값",
  "https://github.com/THU-MAIC/OpenMAIC": {
   "pop": 3128,
   "metric": "★ 3,128"
@@ -13,8 +13,8 @@
   "metric": "★ 879"
  },
  "https://github.com/jingyaogong/minimind": {
-  "pop": 667,
-  "metric": "★ 667"
+  "pop": 391,
+  "metric": "★ 391"
  },
  "https://github.com/Osmantic/ODS": {
   "pop": 77,
@@ -105,8 +105,8 @@
   "metric": "★ 270"
  },
  "https://github.com/obra/superpowers": {
-  "pop": 916,
-  "metric": "★ 916"
+  "pop": 809,
+  "metric": "★ 809"
  },
  "https://huggingface.co/openbmb/MiniCPM5-2B": {
   "pop": 1470,
@@ -409,8 +409,8 @@
   "metric": "♥ 1,062 · 76K 다운로드"
  },
  "https://github.com/HKUDS/CLI-Anything": {
-  "pop": 668,
-  "metric": "★ 668"
+  "pop": 561,
+  "metric": "★ 561"
  },
  "https://github.com/ifixai-ai/iFixAi": {
   "pop": 2143,
@@ -717,8 +717,8 @@
   "metric": "♥ 478 · 2.3M 다운로드"
  },
  "https://github.com/elementalsouls/Claude-BugHunter": {
-  "pop": 1615,
-  "metric": "★ 1,615"
+  "pop": 1372,
+  "metric": "★ 1,372"
  },
  "https://github.com/mvanhorn/last30days-skill": {
   "pop": 1062,
@@ -749,8 +749,8 @@
   "metric": "♥ 1,073 · 4K 다운로드"
  },
  "https://github.com/openvinotoolkit/openvino": {
-  "pop": 152,
-  "metric": "★ 152"
+  "pop": 111,
+  "metric": "★ 111"
  },
  "https://huggingface.co/tencent/Hy4-flash": {
   "pop": 620,
@@ -761,27 +761,27 @@
   "metric": "♥ 490"
  },
  "https://huggingface.co/thinkingmachines/Inkling-2-Mini": {
-  "pop": 6461,
-  "metric": "♥ 6,461 · 156K 다운로드"
+  "pop": 6602,
+  "metric": "♥ 6,602 · 177K 다운로드"
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
-  "pop": 1605,
-  "metric": "♥ 1,605 · 3.3M 다운로드"
+  "pop": 1687,
+  "metric": "♥ 1,687 · 3.6M 다운로드"
  },
  "https://huggingface.co/inworld/voice-isolator": {
   "pop": 960,
   "metric": "♥ 960 · 15K 다운로드"
  },
  "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
-  "pop": 1035,
-  "metric": "♥ 1,035 · 1.1M 다운로드"
+  "pop": 1103,
+  "metric": "♥ 1,103 · 1.3M 다운로드"
  },
  "https://huggingface.co/SulphurAI/Sulphur-3": {
-  "pop": 1367,
-  "metric": "♥ 1,367 · 539K 다운로드"
+  "pop": 1449,
+  "metric": "♥ 1,449 · 760K 다운로드"
  },
  "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
-  "pop": 634,
-  "metric": "♥ 634 · 383K 다운로드"
+  "pop": 733,
+  "metric": "♥ 733 · 474K 다운로드"
  }
 }
