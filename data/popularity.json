@@ -1,24 +1,24 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-11-30 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-01 · URL별 최신값",
+ "https://github.com/Imbad0202/academic-research-skills": {
+  "pop": 193,
+  "metric": "★ 193"
+ },
  "https://github.com/THU-MAIC/OpenMAIC": {
   "pop": 3128,
   "metric": "★ 3,128"
  },
- "https://github.com/tt-a1i/archify": {
-  "pop": 3991,
-  "metric": "★ 3,991"
+ "https://github.com/jingyaogong/minimind": {
+  "pop": 683,
+  "metric": "★ 683"
  },
  "https://github.com/K-Dense-AI/scientific-agent-skills": {
   "pop": 879,
   "metric": "★ 879"
  },
- "https://github.com/jingyaogong/minimind": {
-  "pop": 355,
-  "metric": "★ 355"
- },
- "https://github.com/Osmantic/ODS": {
-  "pop": 77,
-  "metric": "★ 77"
+ "https://github.com/affaan-m/ECC": {
+  "pop": 987,
+  "metric": "★ 987"
  },
  "https://huggingface.co/Qwen/Qwen3.8-Flash-Next": {
   "pop": 4947,
@@ -32,21 +32,13 @@
   "pop": 1695,
   "metric": "♥ 1,695 · 304K 다운로드"
  },
- "https://huggingface.co/Qwen/Qwen3.8-27B": {
-  "pop": 20797,
-  "metric": "♥ 20,797 · 6.5M 다운로드"
- },
  "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF": {
   "pop": 668,
   "metric": "♥ 668 · 431K 다운로드"
  },
- "https://github.com/Imbad0202/academic-research-skills": {
-  "pop": 193,
-  "metric": "★ 193"
- },
- "https://github.com/affaan-m/ECC": {
-  "pop": 987,
-  "metric": "★ 987"
+ "https://huggingface.co/Qwen/Qwen3.8-27B": {
+  "pop": 20797,
+  "metric": "♥ 20,797 · 6.5M 다운로드"
  },
  "https://github.com/google-research/timesfm": {
   "pop": 343,
@@ -105,8 +97,8 @@
   "metric": "★ 270"
  },
  "https://github.com/obra/superpowers": {
-  "pop": 825,
-  "metric": "★ 825"
+  "pop": 910,
+  "metric": "★ 910"
  },
  "https://huggingface.co/openbmb/MiniCPM5-2B": {
   "pop": 1470,
@@ -409,8 +401,8 @@
   "metric": "♥ 1,062 · 76K 다운로드"
  },
  "https://github.com/HKUDS/CLI-Anything": {
-  "pop": 617,
-  "metric": "★ 617"
+  "pop": 724,
+  "metric": "★ 724"
  },
  "https://github.com/ifixai-ai/iFixAi": {
   "pop": 2143,
@@ -717,8 +709,8 @@
   "metric": "♥ 478 · 2.3M 다운로드"
  },
  "https://github.com/elementalsouls/Claude-BugHunter": {
-  "pop": 1219,
-  "metric": "★ 1,219"
+  "pop": 1514,
+  "metric": "★ 1,514"
  },
  "https://github.com/mvanhorn/last30days-skill": {
   "pop": 1062,
@@ -749,8 +741,8 @@
   "metric": "♥ 1,073 · 4K 다운로드"
  },
  "https://github.com/openvinotoolkit/openvino": {
-  "pop": 100,
-  "metric": "★ 100"
+  "pop": 144,
+  "metric": "★ 144"
  },
  "https://huggingface.co/tencent/Hy4-flash": {
   "pop": 620,
@@ -761,12 +753,12 @@
   "metric": "♥ 490"
  },
  "https://huggingface.co/thinkingmachines/Inkling-2-Mini": {
-  "pop": 6752,
-  "metric": "♥ 6,752 · 212K 다운로드"
+  "pop": 6938,
+  "metric": "♥ 6,938 · 242K 다운로드"
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
-  "pop": 1750,
-  "metric": "♥ 1,750 · 3.9M 다운로드"
+  "pop": 1821,
+  "metric": "♥ 1,821 · 4.2M 다운로드"
  },
  "https://huggingface.co/inworld/voice-isolator": {
   "pop": 960,
@@ -777,11 +769,15 @@
   "metric": "♥ 1,103 · 1.3M 다운로드"
  },
  "https://huggingface.co/SulphurAI/Sulphur-3": {
-  "pop": 1516,
-  "metric": "♥ 1,516 · 888K 다운로드"
+  "pop": 1575,
+  "metric": "♥ 1,575 · 967K 다운로드"
  },
  "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
-  "pop": 856,
-  "metric": "♥ 856 · 554K 다운로드"
+  "pop": 999,
+  "metric": "♥ 999 · 659K 다운로드"
+ },
+ "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0": {
+  "pop": 510,
+  "metric": "♥ 510 · 3K 다운로드"
  }
 }
