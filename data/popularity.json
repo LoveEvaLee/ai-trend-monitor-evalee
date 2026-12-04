@@ -1,5 +1,5 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-03 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-04 · URL별 최신값",
  "https://github.com/DietrichGebert/ponytail": {
   "pop": 1949,
   "metric": "★ 1,949"
@@ -20,9 +20,9 @@
   "pop": 520,
   "metric": "★ 520"
  },
- "https://huggingface.co/zai-org/GLM-5.3": {
-  "pop": 1695,
-  "metric": "♥ 1,695 · 304K 다운로드"
+ "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": {
+  "pop": 754,
+  "metric": "♥ 754 · 209K 다운로드"
  },
  "https://huggingface.co/Qwen/Qwen3.8-Flash-Next": {
   "pop": 4947,
@@ -32,9 +32,9 @@
   "pop": 20797,
   "metric": "♥ 20,797 · 6.5M 다운로드"
  },
- "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": {
-  "pop": 754,
-  "metric": "♥ 754 · 209K 다운로드"
+ "https://huggingface.co/zai-org/GLM-5.3": {
+  "pop": 1695,
+  "metric": "♥ 1,695 · 304K 다운로드"
  },
  "https://huggingface.co/zai-org/GLM-5.3-Flash": {
   "pop": 2044,
@@ -65,8 +65,8 @@
   "metric": "★ 270"
  },
  "https://github.com/obra/superpowers": {
-  "pop": 975,
-  "metric": "★ 975"
+  "pop": 906,
+  "metric": "★ 906"
  },
  "https://huggingface.co/openbmb/MiniCPM5-2B": {
   "pop": 1470,
@@ -373,8 +373,8 @@
   "metric": "★ 879"
  },
  "https://github.com/HKUDS/CLI-Anything": {
-  "pop": 578,
-  "metric": "★ 578"
+  "pop": 588,
+  "metric": "★ 588"
  },
  "https://github.com/ifixai-ai/iFixAi": {
   "pop": 2143,
@@ -685,8 +685,8 @@
   "metric": "♥ 478 · 2.3M 다운로드"
  },
  "https://github.com/elementalsouls/Claude-BugHunter": {
-  "pop": 1593,
-  "metric": "★ 1,593"
+  "pop": 1418,
+  "metric": "★ 1,418"
  },
  "https://github.com/mvanhorn/last30days-skill": {
   "pop": 1062,
@@ -717,12 +717,12 @@
   "metric": "♥ 1,073 · 4K 다운로드"
  },
  "https://github.com/jingyaogong/minimind": {
-  "pop": 557,
-  "metric": "★ 557"
+  "pop": 512,
+  "metric": "★ 512"
  },
  "https://github.com/openvinotoolkit/openvino": {
-  "pop": 157,
-  "metric": "★ 157"
+  "pop": 128,
+  "metric": "★ 128"
  },
  "https://huggingface.co/tencent/Hy4-flash": {
   "pop": 620,
@@ -733,8 +733,8 @@
   "metric": "♥ 490"
  },
  "https://huggingface.co/thinkingmachines/Inkling-2-Mini": {
-  "pop": 3890,
-  "metric": "♥ 3,890 · 287K 다운로드"
+  "pop": 4024,
+  "metric": "♥ 4,024 · 301K 다운로드"
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
   "pop": 1821,
@@ -753,19 +753,19 @@
   "metric": "♥ 1,641 · 1M 다운로드"
  },
  "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
-  "pop": 1073,
-  "metric": "♥ 1,073 · 881K 다운로드"
+  "pop": 1168,
+  "metric": "♥ 1,168 · 963K 다운로드"
  },
  "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0": {
-  "pop": 559,
-  "metric": "♥ 559 · 5K 다운로드"
+  "pop": 653,
+  "metric": "♥ 653 · 8K 다운로드"
  },
  "https://huggingface.co/baidu/Unlimited-SVG": {
-  "pop": 1325,
-  "metric": "♥ 1,325 · 6K 다운로드"
+  "pop": 1583,
+  "metric": "♥ 1,583 · 20K 다운로드"
  },
  "https://huggingface.co/Amazon-FMR/Ergo": {
-  "pop": 1584,
-  "metric": "♥ 1,584 · 3K 다운로드"
+  "pop": 2015,
+  "metric": "♥ 2,015 · 10K 다운로드"
  }
 }
