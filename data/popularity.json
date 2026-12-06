@@ -1,24 +1,24 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-05 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-06 · URL별 최신값",
  "https://github.com/affaan-m/ECC": {
   "pop": 987,
   "metric": "★ 987"
  },
- "https://github.com/DietrichGebert/ponytail": {
-  "pop": 1949,
-  "metric": "★ 1,949"
+ "https://github.com/cathrynlavery/diagram-design": {
+  "pop": 1815,
+  "metric": "★ 1,815"
  },
  "https://github.com/NousResearch/hermes-agent": {
   "pop": 520,
   "metric": "★ 520"
  },
- "https://github.com/anthropics/skills": {
-  "pop": 1676,
-  "metric": "★ 1,676"
+ "https://github.com/anomalyco/opencode": {
+  "pop": 1310,
+  "metric": "★ 1,310"
  },
- "https://github.com/cathrynlavery/diagram-design": {
-  "pop": 1815,
-  "metric": "★ 1,815"
+ "https://github.com/blader/humanizer": {
+  "pop": 748,
+  "metric": "★ 748"
  },
  "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": {
   "pop": 754,
@@ -28,10 +28,6 @@
   "pop": 20797,
   "metric": "♥ 20,797 · 6.5M 다운로드"
  },
- "https://huggingface.co/Qwen/Qwen3.8-Flash-Next": {
-  "pop": 4947,
-  "metric": "♥ 4,947 · 433K 다운로드"
- },
  "https://huggingface.co/XHToken/Spark-X2.5-4B": {
   "pop": 1102,
   "metric": "♥ 1,102 · 18K 다운로드"
@@ -40,13 +36,9 @@
   "pop": 691,
   "metric": "♥ 691 · 444K 다운로드"
  },
- "https://github.com/anomalyco/opencode": {
-  "pop": 1310,
-  "metric": "★ 1,310"
- },
- "https://github.com/blader/humanizer": {
-  "pop": 748,
-  "metric": "★ 748"
+ "https://huggingface.co/Qwen/Qwen3.8-Flash-Next": {
+  "pop": 4947,
+  "metric": "♥ 4,947 · 433K 다운로드"
  },
  "https://github.com/ayghri/i-have-adhd": {
   "pop": 620,
@@ -232,6 +224,10 @@
   "pop": 1187,
   "metric": "★ 1,187"
  },
+ "https://github.com/anthropics/skills": {
+  "pop": 1676,
+  "metric": "★ 1,676"
+ },
  "https://github.com/zhaoxuya520/reverse-skill": {
   "pop": 409,
   "metric": "★ 409"
@@ -259,6 +255,10 @@
  "https://github.com/mksglu/context-mode": {
   "pop": 449,
   "metric": "★ 449"
+ },
+ "https://github.com/DietrichGebert/ponytail": {
+  "pop": 1949,
+  "metric": "★ 1,949"
  },
  "https://github.com/harry0703/MoneyPrinterTurbo": {
   "pop": 464,
@@ -725,8 +725,8 @@
   "metric": "♥ 490"
  },
  "https://huggingface.co/thinkingmachines/Inkling-2-Mini": {
-  "pop": 3966,
-  "metric": "♥ 3,966 · 301K 다운로드"
+  "pop": 4003,
+  "metric": "♥ 4,003 · 336K 다운로드"
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
   "pop": 1821,
@@ -753,23 +753,39 @@
   "metric": "♥ 653 · 8K 다운로드"
  },
  "https://huggingface.co/baidu/Unlimited-SVG": {
-  "pop": 1803,
-  "metric": "♥ 1,803 · 20K 다운로드"
+  "pop": 1929,
+  "metric": "♥ 1,929 · 24K 다운로드"
  },
  "https://huggingface.co/Amazon-FMR/Ergo": {
-  "pop": 2237,
-  "metric": "♥ 2,237 · 10K 다운로드"
+  "pop": 2361,
+  "metric": "♥ 2,361 · 20K 다운로드"
  },
  "https://github.com/Infisical/infisical": {
-  "pop": 102,
-  "metric": "★ 102"
+  "pop": 513,
+  "metric": "★ 513"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 4210,
-  "metric": "♥ 4,210 · 12 다운로드"
+  "pop": 5169,
+  "metric": "♥ 5,169 · 64K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
-  "pop": 1402,
-  "metric": "♥ 1,402"
+  "pop": 1809,
+  "metric": "♥ 1,809 · 7.4M 다운로드"
+ },
+ "https://github.com/jundot/omlx": {
+  "pop": 75,
+  "metric": "★ 75"
+ },
+ "https://github.com/unslothai/unsloth": {
+  "pop": 175,
+  "metric": "★ 175"
+ },
+ "https://github.com/Niko1221/Strata": {
+  "pop": 787,
+  "metric": "★ 787"
+ },
+ "https://github.com/ggml-org/llama.cpp": {
+  "pop": 169,
+  "metric": "★ 169"
  }
 }
