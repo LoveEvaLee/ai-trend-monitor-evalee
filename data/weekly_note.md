@@ -1,2 +1,2 @@
-[논문 · 2026-12-06] LLM을 3만 건의 인간 분류 레이블로 파인튜닝해 6억 건에 가까운 구인공고를 98% 정확도로 분류(프런티어 모델을 적은 비용으로 능가)한 'Remote Work across Jobs, Companies, and Space' — 대규모 LLM 분류 파이프라인 설계의 좋은 레퍼런스가 될 만함.
-[트렌드 · 2026-12-06] 오늘의 1픽: OpenAI와 Anthropic이 공동으로 일부 암호체계의 취약점을 공개하며 포스트퀀텀 표준 전환을 촉구하는 성명을 냈다 — 경쟁 관계인 두 AI 랩이 보안 이슈에 공동 대응한 보기 드문 사례.
+[논문 · 2026-12-07] 오늘의 1픽: 'Issue Report Text-Based Prediction of Software Bug Resolution Outcomes Using RoBERTa' — Spring Jira·Mozilla Thunderbird 이슈 텍스트로 7종 트랜스포머를 교차검증 비교해 RoBERTa-base가 버그 해결 성공/실패 예측에 가장 강력한 백본임을 실증, LLM 분류/오류예측(IJHCS) 축에 바로 참고할 벤치마크 설계임.
+[트렌드 · 2026-12-07] 오늘의 1픽: 텐센트의 오픈소스 수학 연구보조 모델 HY-Math — AI를 신뢰할 수 있는 연구 조교로 만드는 법을 제시한다.

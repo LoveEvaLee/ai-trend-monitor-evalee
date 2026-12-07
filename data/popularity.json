@@ -1,48 +1,16 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-06 · URL별 최신값",
- "https://github.com/affaan-m/ECC": {
-  "pop": 987,
-  "metric": "★ 987"
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-07 · URL별 최신값",
+ "https://github.com/ayghri/i-have-adhd": {
+  "pop": 620,
+  "metric": "★ 620"
  },
  "https://github.com/cathrynlavery/diagram-design": {
   "pop": 1815,
   "metric": "★ 1,815"
  },
- "https://github.com/NousResearch/hermes-agent": {
-  "pop": 520,
-  "metric": "★ 520"
- },
- "https://github.com/anomalyco/opencode": {
-  "pop": 1310,
-  "metric": "★ 1,310"
- },
- "https://github.com/blader/humanizer": {
-  "pop": 748,
-  "metric": "★ 748"
- },
- "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": {
-  "pop": 754,
-  "metric": "♥ 754 · 209K 다운로드"
- },
- "https://huggingface.co/Qwen/Qwen3.8-27B": {
-  "pop": 20797,
-  "metric": "♥ 20,797 · 6.5M 다운로드"
- },
- "https://huggingface.co/XHToken/Spark-X2.5-4B": {
-  "pop": 1102,
-  "metric": "♥ 1,102 · 18K 다운로드"
- },
- "https://huggingface.co/google/timesfm-3.0-pytorch": {
-  "pop": 691,
-  "metric": "♥ 691 · 444K 다운로드"
- },
- "https://huggingface.co/Qwen/Qwen3.8-Flash-Next": {
-  "pop": 4947,
-  "metric": "♥ 4,947 · 433K 다운로드"
- },
- "https://github.com/ayghri/i-have-adhd": {
-  "pop": 620,
-  "metric": "★ 620"
+ "https://github.com/affaan-m/ECC": {
+  "pop": 987,
+  "metric": "★ 987"
  },
  "https://github.com/coreyhaines31/marketingskills": {
   "pop": 270,
@@ -52,13 +20,25 @@
   "pop": 906,
   "metric": "★ 906"
  },
+ "https://huggingface.co/XHToken/Spark-X2.5-4B": {
+  "pop": 1102,
+  "metric": "♥ 1,102 · 18K 다운로드"
+ },
  "https://huggingface.co/openbmb/MiniCPM5-2B": {
   "pop": 1470,
   "metric": "♥ 1,470 · 272K 다운로드"
  },
+ "https://huggingface.co/Qwen/Qwen3.8-27B": {
+  "pop": 20797,
+  "metric": "♥ 20,797 · 6.5M 다운로드"
+ },
  "https://huggingface.co/ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF": {
   "pop": 807,
   "metric": "♥ 807 · 615K 다운로드"
+ },
+ "https://huggingface.co/google/timesfm-3.0-pytorch": {
+  "pop": 691,
+  "metric": "♥ 691 · 444K 다운로드"
  },
  "https://github.com/Tencent/teamai-cli": {
   "pop": 841,
@@ -392,6 +372,10 @@
   "pop": 5265,
   "metric": "♥ 5,265 · 222K 다운로드"
  },
+ "https://github.com/anomalyco/opencode": {
+  "pop": 1310,
+  "metric": "★ 1,310"
+ },
  "https://github.com/Comfy-Org/ComfyUI": {
   "pop": 1201,
   "metric": "★ 1,201"
@@ -657,8 +641,8 @@
   "metric": "★ 245"
  },
  "https://github.com/ChromeDevTools/chrome-devtools-mcp": {
-  "pop": 156,
-  "metric": "★ 156"
+  "pop": 405,
+  "metric": "★ 405"
  },
  "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF": {
   "pop": 3118,
@@ -725,8 +709,8 @@
   "metric": "♥ 490"
  },
  "https://huggingface.co/thinkingmachines/Inkling-2-Mini": {
-  "pop": 4003,
-  "metric": "♥ 4,003 · 336K 다운로드"
+  "pop": 4020,
+  "metric": "♥ 4,020 · 350K 다운로드"
  },
  "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": {
   "pop": 1821,
@@ -753,39 +737,43 @@
   "metric": "♥ 653 · 8K 다운로드"
  },
  "https://huggingface.co/baidu/Unlimited-SVG": {
-  "pop": 1929,
-  "metric": "♥ 1,929 · 24K 다운로드"
+  "pop": 2483,
+  "metric": "♥ 2,483 · 25K 다운로드"
  },
  "https://huggingface.co/Amazon-FMR/Ergo": {
-  "pop": 2361,
-  "metric": "♥ 2,361 · 20K 다운로드"
+  "pop": 2488,
+  "metric": "♥ 2,488 · 23K 다운로드"
  },
  "https://github.com/Infisical/infisical": {
-  "pop": 513,
-  "metric": "★ 513"
+  "pop": 702,
+  "metric": "★ 702"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 5169,
-  "metric": "♥ 5,169 · 64K 다운로드"
+  "pop": 5822,
+  "metric": "♥ 5,822 · 103K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
-  "pop": 1809,
-  "metric": "♥ 1,809 · 7.4M 다운로드"
+  "pop": 2105,
+  "metric": "♥ 2,105 · 11.2M 다운로드"
  },
  "https://github.com/jundot/omlx": {
-  "pop": 75,
-  "metric": "★ 75"
+  "pop": 307,
+  "metric": "★ 307"
  },
  "https://github.com/unslothai/unsloth": {
   "pop": 175,
   "metric": "★ 175"
  },
  "https://github.com/Niko1221/Strata": {
-  "pop": 787,
-  "metric": "★ 787"
+  "pop": 1171,
+  "metric": "★ 1,171"
  },
  "https://github.com/ggml-org/llama.cpp": {
   "pop": 169,
   "metric": "★ 169"
+ },
+ "https://github.com/jesdga95/basalt": {
+  "pop": 304,
+  "metric": "★ 304"
  }
 }
