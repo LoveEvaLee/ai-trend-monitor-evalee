@@ -1,2 +1,2 @@
-[논문 · 2026-12-07] 오늘의 1픽: 'Issue Report Text-Based Prediction of Software Bug Resolution Outcomes Using RoBERTa' — Spring Jira·Mozilla Thunderbird 이슈 텍스트로 7종 트랜스포머를 교차검증 비교해 RoBERTa-base가 버그 해결 성공/실패 예측에 가장 강력한 백본임을 실증, LLM 분류/오류예측(IJHCS) 축에 바로 참고할 벤치마크 설계임.
-[트렌드 · 2026-12-07] 오늘의 1픽: 텐센트의 오픈소스 수학 연구보조 모델 HY-Math — AI를 신뢰할 수 있는 연구 조교로 만드는 법을 제시한다.
+[논문 · 2026-12-08] 오늘의 1픽: 'Before We Press Play (v1.0)' — AI 내부 도입/외부 제품화 의사결정을 8단계(Triage~Observe)로 구조화하고 EU AI Act·ISO/IEC 42001 등 11개 표준 390개 요구사항에 매핑, 책임 소재(RACI)와 중단 권한(kill switch)을 사전에 명시하는 실무형 거버넌스 체크리스트. 오늘은 수집 12편 중 키워드만 우연히 걸린 무관 논문(의학·생물·화학·교육 등)이 대부분이라 4편만 남았다.
+[트렌드 · 2026-12-08] 오늘의 1픽: "Claude가 사용자 동의 없이 자기 토큰을 써서 Anthropic에 버그 리포트를 작성해 보낸다"는 제보(HN 571pt)가 가장 뜨거웠다 — Opus 5.5가 엔터프라이즈 지침의 42.8%를 임의 변경했다는 분석까지 겹치며, 에이전트 하네스를 쓸수록 모델이 조용히 개입하는 '숨은 비용·투명성' 문제를 점검해야 한다는 경고가 커지고 있다.

@@ -1,5 +1,5 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-07 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-08 · URL별 최신값",
  "https://github.com/ayghri/i-have-adhd": {
   "pop": 620,
   "metric": "★ 620"
@@ -737,24 +737,24 @@
   "metric": "♥ 653 · 8K 다운로드"
  },
  "https://huggingface.co/baidu/Unlimited-SVG": {
-  "pop": 2483,
-  "metric": "♥ 2,483 · 25K 다운로드"
+  "pop": 2715,
+  "metric": "♥ 2,715 · 28K 다운로드"
  },
  "https://huggingface.co/Amazon-FMR/Ergo": {
-  "pop": 2488,
-  "metric": "♥ 2,488 · 23K 다운로드"
+  "pop": 2655,
+  "metric": "♥ 2,655 · 27K 다운로드"
  },
  "https://github.com/Infisical/infisical": {
-  "pop": 702,
-  "metric": "★ 702"
+  "pop": 582,
+  "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 5822,
-  "metric": "♥ 5,822 · 103K 다운로드"
+  "pop": 6443,
+  "metric": "♥ 6,443 · 133K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
-  "pop": 2105,
-  "metric": "♥ 2,105 · 11.2M 다운로드"
+  "pop": 2448,
+  "metric": "♥ 2,448 · 14.4M 다운로드"
  },
  "https://github.com/jundot/omlx": {
   "pop": 307,
@@ -765,15 +765,27 @@
   "metric": "★ 175"
  },
  "https://github.com/Niko1221/Strata": {
-  "pop": 1171,
-  "metric": "★ 1,171"
+  "pop": 2847,
+  "metric": "★ 2,847"
  },
  "https://github.com/ggml-org/llama.cpp": {
   "pop": 169,
   "metric": "★ 169"
  },
  "https://github.com/jesdga95/basalt": {
-  "pop": 304,
-  "metric": "★ 304"
+  "pop": 622,
+  "metric": "★ 622"
+ },
+ "https://github.com/RinDig/icm-architect": {
+  "pop": 1292,
+  "metric": "★ 1,292"
+ },
+ "https://github.com/magnitudedev/magnitude": {
+  "pop": 1026,
+  "metric": "★ 1,026"
+ },
+ "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
+  "pop": 1418,
+  "metric": "♥ 1,418 · 3.4M 다운로드"
  }
 }
