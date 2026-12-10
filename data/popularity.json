@@ -1,24 +1,28 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-09 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-10 · URL별 최신값",
  "https://github.com/ayghri/i-have-adhd": {
   "pop": 620,
   "metric": "★ 620"
- },
- "https://github.com/Tencent/teamai-cli": {
-  "pop": 841,
-  "metric": "★ 841"
  },
  "https://github.com/obra/superpowers": {
   "pop": 906,
   "metric": "★ 906"
  },
- "https://github.com/pascalorg/editor": {
-  "pop": 107,
-  "metric": "★ 107"
+ "https://github.com/alsk1992/CloddsBot": {
+  "pop": 626,
+  "metric": "★ 626"
  },
- "https://github.com/earthtojake/text-to-cad": {
-  "pop": 620,
-  "metric": "★ 620"
+ "https://github.com/Tencent/teamai-cli": {
+  "pop": 841,
+  "metric": "★ 841"
+ },
+ "https://github.com/cathrynlavery/diagram-design": {
+  "pop": 1815,
+  "metric": "★ 1,815"
+ },
+ "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash": {
+  "pop": 3524,
+  "metric": "♥ 3,524 · 512K 다운로드"
  },
  "https://huggingface.co/openbmb/MiniCPM5-2B": {
   "pop": 1470,
@@ -35,22 +39,6 @@
  "https://huggingface.co/ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF": {
   "pop": 807,
   "metric": "♥ 807 · 615K 다운로드"
- },
- "https://huggingface.co/google/timesfm-3.0-pytorch": {
-  "pop": 691,
-  "metric": "♥ 691 · 444K 다운로드"
- },
- "https://github.com/alsk1992/CloddsBot": {
-  "pop": 626,
-  "metric": "★ 626"
- },
- "https://github.com/cathrynlavery/diagram-design": {
-  "pop": 1815,
-  "metric": "★ 1,815"
- },
- "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash": {
-  "pop": 3524,
-  "metric": "♥ 3,524 · 512K 다운로드"
  },
  "https://github.com/melgarafael/DeskcommCRM": {
   "pop": 193,
@@ -264,6 +252,10 @@
   "pop": 270,
   "metric": "★ 270"
  },
+ "https://github.com/earthtojake/text-to-cad": {
+  "pop": 620,
+  "metric": "★ 620"
+ },
  "https://huggingface.co/Cloudflare/clef-flash": {
   "pop": 590,
   "metric": "♥ 590 · 11K 다운로드"
@@ -357,8 +349,8 @@
   "metric": "★ 1,070"
  },
  "https://github.com/ruvnet/ruflo": {
-  "pop": 222,
-  "metric": "★ 222"
+  "pop": 470,
+  "metric": "★ 470"
  },
  "https://huggingface.co/fishaudio/drama-3": {
   "pop": 887,
@@ -737,8 +729,8 @@
   "metric": "♥ 653 · 8K 다운로드"
  },
  "https://huggingface.co/baidu/Unlimited-SVG": {
-  "pop": 2715,
-  "metric": "♥ 2,715 · 28K 다운로드"
+  "pop": 2984,
+  "metric": "♥ 2,984 · 33K 다운로드"
  },
  "https://huggingface.co/Amazon-FMR/Ergo": {
   "pop": 2719,
@@ -749,20 +741,20 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 6966,
-  "metric": "♥ 6,966 · 155K 다운로드"
+  "pop": 7506,
+  "metric": "♥ 7,506 · 186K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
-  "pop": 2694,
-  "metric": "♥ 2,694 · 17M 다운로드"
+  "pop": 3011,
+  "metric": "♥ 3,011 · 19.7M 다운로드"
  },
  "https://github.com/jundot/omlx": {
   "pop": 307,
   "metric": "★ 307"
  },
  "https://github.com/unslothai/unsloth": {
-  "pop": 175,
-  "metric": "★ 175"
+  "pop": 344,
+  "metric": "★ 344"
  },
  "https://github.com/Niko1221/Strata": {
   "pop": 2847,
@@ -781,15 +773,23 @@
   "metric": "★ 1,704"
  },
  "https://github.com/magnitudedev/magnitude": {
-  "pop": 1416,
-  "metric": "★ 1,416"
+  "pop": 1585,
+  "metric": "★ 1,585"
  },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
-  "pop": 1664,
-  "metric": "♥ 1,664 · 4.3M 다운로드"
+  "pop": 2062,
+  "metric": "♥ 2,062 · 5.3M 다운로드"
  },
  "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
-  "pop": 1037,
-  "metric": "♥ 1,037 · 952K 다운로드"
+  "pop": 1289,
+  "metric": "♥ 1,289 · 1.6M 다운로드"
+ },
+ "https://github.com/BitterSecurity/Decepticon": {
+  "pop": 602,
+  "metric": "★ 602"
+ },
+ "https://github.com/hindsightai/hindsight": {
+  "pop": 1563,
+  "metric": "★ 1,563"
  }
 }
