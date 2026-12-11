@@ -1,24 +1,24 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-10 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-11 · URL별 최신값",
  "https://github.com/ayghri/i-have-adhd": {
   "pop": 620,
   "metric": "★ 620"
  },
- "https://github.com/obra/superpowers": {
-  "pop": 906,
-  "metric": "★ 906"
+ "https://github.com/melgarafael/DeskcommCRM": {
+  "pop": 193,
+  "metric": "★ 193"
+ },
+ "https://github.com/vastsa/PI-Desktop": {
+  "pop": 552,
+  "metric": "★ 552"
  },
  "https://github.com/alsk1992/CloddsBot": {
   "pop": 626,
   "metric": "★ 626"
  },
- "https://github.com/Tencent/teamai-cli": {
-  "pop": 841,
-  "metric": "★ 841"
- },
- "https://github.com/cathrynlavery/diagram-design": {
-  "pop": 1815,
-  "metric": "★ 1,815"
+ "https://github.com/nashsu/llm_wiki": {
+  "pop": 647,
+  "metric": "★ 647"
  },
  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash": {
   "pop": 3524,
@@ -35,22 +35,6 @@
  "https://huggingface.co/Qwen/Qwen3.8-27B": {
   "pop": 20797,
   "metric": "♥ 20,797 · 6.5M 다운로드"
- },
- "https://huggingface.co/ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF": {
-  "pop": 807,
-  "metric": "♥ 807 · 615K 다운로드"
- },
- "https://github.com/melgarafael/DeskcommCRM": {
-  "pop": 193,
-  "metric": "★ 193"
- },
- "https://github.com/vastsa/PI-Desktop": {
-  "pop": 552,
-  "metric": "★ 552"
- },
- "https://github.com/nashsu/llm_wiki": {
-  "pop": 647,
-  "metric": "★ 647"
  },
  "https://huggingface.co/nex-agi/Nex-N2.5-mini": {
   "pop": 811,
@@ -172,6 +156,10 @@
   "pop": 3976,
   "metric": "♥ 3,976 · 2.2M 다운로드"
  },
+ "https://github.com/obra/superpowers": {
+  "pop": 906,
+  "metric": "★ 906"
+ },
  "https://github.com/rohitg00/ai-engineering-from-scratch": {
   "pop": 219,
   "metric": "★ 219"
@@ -217,8 +205,8 @@
   "metric": "★ 349"
  },
  "https://github.com/mksglu/context-mode": {
-  "pop": 449,
-  "metric": "★ 449"
+  "pop": 438,
+  "metric": "★ 438"
  },
  "https://github.com/DietrichGebert/ponytail": {
   "pop": 1949,
@@ -275,6 +263,10 @@
  "https://huggingface.co/autotrust/JEV-27B-VL": {
   "pop": 2856,
   "metric": "♥ 2,856 · 1.5M 다운로드"
+ },
+ "https://github.com/cathrynlavery/diagram-design": {
+  "pop": 1815,
+  "metric": "★ 1,815"
  },
  "https://github.com/manaflow-ai/cmux": {
   "pop": 96,
@@ -729,8 +721,8 @@
   "metric": "♥ 653 · 8K 다운로드"
  },
  "https://huggingface.co/baidu/Unlimited-SVG": {
-  "pop": 2984,
-  "metric": "♥ 2,984 · 33K 다운로드"
+  "pop": 3079,
+  "metric": "♥ 3,079 · 35K 다운로드"
  },
  "https://huggingface.co/Amazon-FMR/Ergo": {
   "pop": 2719,
@@ -741,12 +733,12 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 7506,
-  "metric": "♥ 7,506 · 186K 다운로드"
+  "pop": 7964,
+  "metric": "♥ 7,964 · 215K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
-  "pop": 3011,
-  "metric": "♥ 3,011 · 19.7M 다운로드"
+  "pop": 3210,
+  "metric": "♥ 3,210 · 22.1M 다운로드"
  },
  "https://github.com/jundot/omlx": {
   "pop": 307,
@@ -773,16 +765,16 @@
   "metric": "★ 1,704"
  },
  "https://github.com/magnitudedev/magnitude": {
-  "pop": 1585,
-  "metric": "★ 1,585"
+  "pop": 1750,
+  "metric": "★ 1,750"
  },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
-  "pop": 2062,
-  "metric": "♥ 2,062 · 5.3M 다운로드"
+  "pop": 2482,
+  "metric": "♥ 2,482 · 6.1M 다운로드"
  },
  "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
-  "pop": 1289,
-  "metric": "♥ 1,289 · 1.6M 다운로드"
+  "pop": 1423,
+  "metric": "♥ 1,423 · 2.2M 다운로드"
  },
  "https://github.com/BitterSecurity/Decepticon": {
   "pop": 602,
@@ -791,5 +783,17 @@
  "https://github.com/hindsightai/hindsight": {
   "pop": 1563,
   "metric": "★ 1,563"
+ },
+ "https://github.com/langbot-app/LangBot": {
+  "pop": 845,
+  "metric": "★ 845"
+ },
+ "https://github.com/forcedotcom/sf-skills": {
+  "pop": 4,
+  "metric": "★ 4"
+ },
+ "https://github.com/NousResearch/hermes-agent": {
+  "pop": 376,
+  "metric": "★ 376"
  }
 }
