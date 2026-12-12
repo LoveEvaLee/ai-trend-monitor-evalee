@@ -1,45 +1,5 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-11 · URL별 최신값",
- "https://github.com/ayghri/i-have-adhd": {
-  "pop": 620,
-  "metric": "★ 620"
- },
- "https://github.com/melgarafael/DeskcommCRM": {
-  "pop": 193,
-  "metric": "★ 193"
- },
- "https://github.com/vastsa/PI-Desktop": {
-  "pop": 552,
-  "metric": "★ 552"
- },
- "https://github.com/alsk1992/CloddsBot": {
-  "pop": 626,
-  "metric": "★ 626"
- },
- "https://github.com/nashsu/llm_wiki": {
-  "pop": 647,
-  "metric": "★ 647"
- },
- "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash": {
-  "pop": 3524,
-  "metric": "♥ 3,524 · 512K 다운로드"
- },
- "https://huggingface.co/openbmb/MiniCPM5-2B": {
-  "pop": 1470,
-  "metric": "♥ 1,470 · 272K 다운로드"
- },
- "https://huggingface.co/XHToken/Spark-X2.5-4B": {
-  "pop": 1102,
-  "metric": "♥ 1,102 · 18K 다운로드"
- },
- "https://huggingface.co/Qwen/Qwen3.8-27B": {
-  "pop": 20797,
-  "metric": "♥ 20,797 · 6.5M 다운로드"
- },
- "https://huggingface.co/nex-agi/Nex-N2.5-mini": {
-  "pop": 811,
-  "metric": "♥ 811 · 5K 다운로드"
- },
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-12 · URL별 최신값",
  "https://github.com/JustVugg/colibri": {
   "pop": 803,
   "metric": "★ 803"
@@ -47,6 +7,10 @@
  "https://github.com/tech-leads-club/agent-skills": {
   "pop": 265,
   "metric": "★ 265"
+ },
+ "https://github.com/melgarafael/DeskcommCRM": {
+  "pop": 193,
+  "metric": "★ 193"
  },
  "https://github.com/calesthio/OpenMontage": {
   "pop": 758,
@@ -56,9 +20,25 @@
   "pop": 764,
   "metric": "★ 764"
  },
+ "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash": {
+  "pop": 3524,
+  "metric": "♥ 3,524 · 512K 다운로드"
+ },
+ "https://huggingface.co/openbmb/MiniCPM5-2B": {
+  "pop": 1470,
+  "metric": "♥ 1,470 · 272K 다운로드"
+ },
  "https://huggingface.co/Edge0/Edge0-35B-A3B-preview": {
   "pop": 2894,
   "metric": "♥ 2,894 · 18K 다운로드"
+ },
+ "https://huggingface.co/nex-agi/Nex-N2.5-mini": {
+  "pop": 811,
+  "metric": "♥ 811 · 5K 다운로드"
+ },
+ "https://huggingface.co/Qwen/Qwen3.8-27B": {
+  "pop": 20797,
+  "metric": "♥ 20,797 · 6.5M 다운로드"
  },
  "https://github.com/alibaba/open-code-review": {
   "pop": 764,
@@ -89,8 +69,8 @@
   "metric": "★ 135"
  },
  "https://github.com/cloudflare/security-audit-skill": {
-  "pop": 2088,
-  "metric": "★ 2,088"
+  "pop": 453,
+  "metric": "★ 453"
  },
  "https://github.com/anthropics/claude-code": {
   "pop": 419,
@@ -205,8 +185,8 @@
   "metric": "★ 349"
  },
  "https://github.com/mksglu/context-mode": {
-  "pop": 438,
-  "metric": "★ 438"
+  "pop": 469,
+  "metric": "★ 469"
  },
  "https://github.com/DietrichGebert/ponytail": {
   "pop": 1949,
@@ -255,6 +235,10 @@
  "https://huggingface.co/Aleph-Alpha/Kolibri-1": {
   "pop": 860,
   "metric": "♥ 860 · 10K 다운로드"
+ },
+ "https://github.com/ayghri/i-have-adhd": {
+  "pop": 620,
+  "metric": "★ 620"
  },
  "https://github.com/deepseek-ai/DeepGEMM": {
   "pop": 363,
@@ -733,12 +717,12 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 7964,
-  "metric": "♥ 7,964 · 215K 다운로드"
+  "pop": 8532,
+  "metric": "♥ 8,532 · 245K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
-  "pop": 3210,
-  "metric": "♥ 3,210 · 22.1M 다운로드"
+  "pop": 3435,
+  "metric": "♥ 3,435 · 24.1M 다운로드"
  },
  "https://github.com/jundot/omlx": {
   "pop": 307,
@@ -769,12 +753,12 @@
   "metric": "★ 1,750"
  },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
-  "pop": 2482,
-  "metric": "♥ 2,482 · 6.1M 다운로드"
+  "pop": 3005,
+  "metric": "♥ 3,005 · 7.2M 다운로드"
  },
  "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
-  "pop": 1423,
-  "metric": "♥ 1,423 · 2.2M 다운로드"
+  "pop": 1740,
+  "metric": "♥ 1,740 · 2.8M 다운로드"
  },
  "https://github.com/BitterSecurity/Decepticon": {
   "pop": 602,
@@ -785,8 +769,8 @@
   "metric": "★ 1,563"
  },
  "https://github.com/langbot-app/LangBot": {
-  "pop": 845,
-  "metric": "★ 845"
+  "pop": 1555,
+  "metric": "★ 1,555"
  },
  "https://github.com/forcedotcom/sf-skills": {
   "pop": 4,
@@ -795,5 +779,17 @@
  "https://github.com/NousResearch/hermes-agent": {
   "pop": 376,
   "metric": "★ 376"
+ },
+ "https://github.com/koala73/worldmonitor": {
+  "pop": 673,
+  "metric": "★ 673"
+ },
+ "https://github.com/KKKKhazix/khazix-skills": {
+  "pop": 175,
+  "metric": "★ 175"
+ },
+ "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
+  "pop": 817,
+  "metric": "♥ 817 · 4K 다운로드"
  }
 }
