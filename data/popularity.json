@@ -1,5 +1,5 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-12 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-13 · URL별 최신값",
  "https://github.com/JustVugg/colibri": {
   "pop": 803,
   "metric": "★ 803"
@@ -69,8 +69,8 @@
   "metric": "★ 135"
  },
  "https://github.com/cloudflare/security-audit-skill": {
-  "pop": 453,
-  "metric": "★ 453"
+  "pop": 1418,
+  "metric": "★ 1,418"
  },
  "https://github.com/anthropics/claude-code": {
   "pop": 419,
@@ -185,8 +185,8 @@
   "metric": "★ 349"
  },
  "https://github.com/mksglu/context-mode": {
-  "pop": 469,
-  "metric": "★ 469"
+  "pop": 1273,
+  "metric": "★ 1,273"
  },
  "https://github.com/DietrichGebert/ponytail": {
   "pop": 1949,
@@ -717,12 +717,12 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 8532,
-  "metric": "♥ 8,532 · 245K 다운로드"
+  "pop": 8882,
+  "metric": "♥ 8,882 · 269K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
-  "pop": 3435,
-  "metric": "♥ 3,435 · 24.1M 다운로드"
+  "pop": 3577,
+  "metric": "♥ 3,577 · 26.3M 다운로드"
  },
  "https://github.com/jundot/omlx": {
   "pop": 307,
@@ -753,12 +753,12 @@
   "metric": "★ 1,750"
  },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
-  "pop": 3005,
-  "metric": "♥ 3,005 · 7.2M 다운로드"
+  "pop": 3235,
+  "metric": "♥ 3,235 · 8.8M 다운로드"
  },
  "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
-  "pop": 1740,
-  "metric": "♥ 1,740 · 2.8M 다운로드"
+  "pop": 1922,
+  "metric": "♥ 1,922 · 3.6M 다운로드"
  },
  "https://github.com/BitterSecurity/Decepticon": {
   "pop": 602,
@@ -769,8 +769,8 @@
   "metric": "★ 1,563"
  },
  "https://github.com/langbot-app/LangBot": {
-  "pop": 1555,
-  "metric": "★ 1,555"
+  "pop": 926,
+  "metric": "★ 926"
  },
  "https://github.com/forcedotcom/sf-skills": {
   "pop": 4,
@@ -781,15 +781,19 @@
   "metric": "★ 376"
  },
  "https://github.com/koala73/worldmonitor": {
-  "pop": 673,
-  "metric": "★ 673"
+  "pop": 608,
+  "metric": "★ 608"
  },
  "https://github.com/KKKKhazix/khazix-skills": {
   "pop": 175,
   "metric": "★ 175"
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
-  "pop": 817,
-  "metric": "♥ 817 · 4K 다운로드"
+  "pop": 904,
+  "metric": "♥ 904 · 5K 다운로드"
+ },
+ "https://github.com/BaaRai/ARTEX": {
+  "pop": 1068,
+  "metric": "★ 1,068"
  }
 }
