@@ -1,44 +1,8 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-13 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-14 · URL별 최신값",
  "https://github.com/JustVugg/colibri": {
   "pop": 803,
   "metric": "★ 803"
- },
- "https://github.com/tech-leads-club/agent-skills": {
-  "pop": 265,
-  "metric": "★ 265"
- },
- "https://github.com/melgarafael/DeskcommCRM": {
-  "pop": 193,
-  "metric": "★ 193"
- },
- "https://github.com/calesthio/OpenMontage": {
-  "pop": 758,
-  "metric": "★ 758"
- },
- "https://github.com/asgeirtj/system_prompts_leaks": {
-  "pop": 764,
-  "metric": "★ 764"
- },
- "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash": {
-  "pop": 3524,
-  "metric": "♥ 3,524 · 512K 다운로드"
- },
- "https://huggingface.co/openbmb/MiniCPM5-2B": {
-  "pop": 1470,
-  "metric": "♥ 1,470 · 272K 다운로드"
- },
- "https://huggingface.co/Edge0/Edge0-35B-A3B-preview": {
-  "pop": 2894,
-  "metric": "♥ 2,894 · 18K 다운로드"
- },
- "https://huggingface.co/nex-agi/Nex-N2.5-mini": {
-  "pop": 811,
-  "metric": "♥ 811 · 5K 다운로드"
- },
- "https://huggingface.co/Qwen/Qwen3.8-27B": {
-  "pop": 20797,
-  "metric": "♥ 20,797 · 6.5M 다운로드"
  },
  "https://github.com/alibaba/open-code-review": {
   "pop": 764,
@@ -51,6 +15,34 @@
  "https://github.com/Panniantong/Agent-Reach": {
   "pop": 1156,
   "metric": "★ 1,156"
+ },
+ "https://github.com/asgeirtj/system_prompts_leaks": {
+  "pop": 764,
+  "metric": "★ 764"
+ },
+ "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash": {
+  "pop": 3524,
+  "metric": "♥ 3,524 · 512K 다운로드"
+ },
+ "https://huggingface.co/Edge0/Edge0-35B-A3B-preview": {
+  "pop": 2894,
+  "metric": "♥ 2,894 · 18K 다운로드"
+ },
+ "https://huggingface.co/openbmb/MiniCPM5-2B": {
+  "pop": 1470,
+  "metric": "♥ 1,470 · 272K 다운로드"
+ },
+ "https://huggingface.co/nex-agi/Nex-N2.5-mini": {
+  "pop": 811,
+  "metric": "♥ 811 · 5K 다운로드"
+ },
+ "https://huggingface.co/Qwen/Qwen3.8-27B": {
+  "pop": 20797,
+  "metric": "♥ 20,797 · 6.5M 다운로드"
+ },
+ "https://github.com/melgarafael/DeskcommCRM": {
+  "pop": 193,
+  "metric": "★ 193"
  },
  "https://github.com/danny-avila/LibreChat": {
   "pop": 254,
@@ -69,8 +61,8 @@
   "metric": "★ 135"
  },
  "https://github.com/cloudflare/security-audit-skill": {
-  "pop": 1418,
-  "metric": "★ 1,418"
+  "pop": 835,
+  "metric": "★ 835"
  },
  "https://github.com/anthropics/claude-code": {
   "pop": 419,
@@ -185,12 +177,12 @@
   "metric": "★ 349"
  },
  "https://github.com/mksglu/context-mode": {
-  "pop": 1273,
-  "metric": "★ 1,273"
+  "pop": 1067,
+  "metric": "★ 1,067"
  },
  "https://github.com/DietrichGebert/ponytail": {
-  "pop": 1949,
-  "metric": "★ 1,949"
+  "pop": 1323,
+  "metric": "★ 1,323"
  },
  "https://github.com/harry0703/MoneyPrinterTurbo": {
   "pop": 464,
@@ -227,6 +219,10 @@
  "https://huggingface.co/Cloudflare/clef-flash": {
   "pop": 590,
   "metric": "♥ 590 · 11K 다운로드"
+ },
+ "https://github.com/calesthio/OpenMontage": {
+  "pop": 758,
+  "metric": "★ 758"
  },
  "https://github.com/cloudflare/cloudflare-os": {
   "pop": 102,
@@ -717,12 +713,12 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 8882,
-  "metric": "♥ 8,882 · 269K 다운로드"
+  "pop": 9267,
+  "metric": "♥ 9,267 · 291K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
-  "pop": 3577,
-  "metric": "♥ 3,577 · 26.3M 다운로드"
+  "pop": 3747,
+  "metric": "♥ 3,747 · 28.5M 다운로드"
  },
  "https://github.com/jundot/omlx": {
   "pop": 307,
@@ -753,12 +749,12 @@
   "metric": "★ 1,750"
  },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
-  "pop": 3235,
-  "metric": "♥ 3,235 · 8.8M 다운로드"
+  "pop": 3446,
+  "metric": "♥ 3,446 · 10M 다운로드"
  },
  "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
-  "pop": 1922,
-  "metric": "♥ 1,922 · 3.6M 다운로드"
+  "pop": 2067,
+  "metric": "♥ 2,067 · 4.1M 다운로드"
  },
  "https://github.com/BitterSecurity/Decepticon": {
   "pop": 602,
@@ -781,19 +777,23 @@
   "metric": "★ 376"
  },
  "https://github.com/koala73/worldmonitor": {
-  "pop": 608,
-  "metric": "★ 608"
+  "pop": 606,
+  "metric": "★ 606"
  },
  "https://github.com/KKKKhazix/khazix-skills": {
   "pop": 175,
   "metric": "★ 175"
  },
  "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": {
-  "pop": 904,
-  "metric": "♥ 904 · 5K 다운로드"
+  "pop": 1006,
+  "metric": "♥ 1,006 · 6K 다운로드"
  },
  "https://github.com/BaaRai/ARTEX": {
   "pop": 1068,
   "metric": "★ 1,068"
+ },
+ "https://github.com/KeygraphHQ/shannon": {
+  "pop": 78,
+  "metric": "★ 78"
  }
 }
