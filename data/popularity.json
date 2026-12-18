@@ -1,5 +1,5 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-17 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-18 · URL별 최신값",
  "https://github.com/affaan-m/ECC": {
   "pop": 987,
   "metric": "★ 987"
@@ -685,8 +685,8 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 10162,
-  "metric": "♥ 10,162 · 356K 다운로드"
+  "pop": 10414,
+  "metric": "♥ 10,414 · 379K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "pop": 3871,
@@ -721,16 +721,16 @@
   "metric": "★ 1,750"
  },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
-  "pop": 4018,
-  "metric": "♥ 4,018 · 13M 다운로드"
+  "pop": 4200,
+  "metric": "♥ 4,200 · 13.8M 다운로드"
  },
  "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
-  "pop": 2357,
-  "metric": "♥ 2,357 · 5M 다운로드"
+  "pop": 2455,
+  "metric": "♥ 2,455 · 5.5M 다운로드"
  },
  "https://github.com/BitterSecurity/Decepticon": {
-  "pop": 2615,
-  "metric": "★ 2,615"
+  "pop": 1432,
+  "metric": "★ 1,432"
  },
  "https://github.com/hindsightai/hindsight": {
   "pop": 1563,
@@ -777,23 +777,27 @@
   "metric": "★ 500"
  },
  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-  "pop": 3248,
-  "metric": "♥ 3,248 · 45K 다운로드"
+  "pop": 3579,
+  "metric": "♥ 3,579 · 67K 다운로드"
  },
  "https://github.com/danieldaeschle/rusty-teams": {
-  "pop": 830,
-  "metric": "★ 830"
+  "pop": 669,
+  "metric": "★ 669"
  },
  "https://github.com/shanraisshan/claude-code-best-practice": {
-  "pop": 899,
-  "metric": "★ 899"
+  "pop": 1270,
+  "metric": "★ 1,270"
  },
  "https://github.com/Zaneris/passenger": {
-  "pop": 521,
-  "metric": "★ 521"
+  "pop": 388,
+  "metric": "★ 388"
  },
  "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash": {
-  "pop": 972,
-  "metric": "♥ 972 · 8K 다운로드"
+  "pop": 1080,
+  "metric": "♥ 1,080 · 9K 다운로드"
+ },
+ "https://github.com/google-gemini/gemini-skills": {
+  "pop": 242,
+  "metric": "★ 242"
  }
 }
