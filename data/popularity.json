@@ -1,5 +1,5 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-18 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-19 · URL별 최신값",
  "https://github.com/affaan-m/ECC": {
   "pop": 987,
   "metric": "★ 987"
@@ -81,8 +81,8 @@
   "metric": "♥ 3,976 · 2.2M 다운로드"
  },
  "https://github.com/obra/superpowers": {
-  "pop": 589,
-  "metric": "★ 589"
+  "pop": 715,
+  "metric": "★ 715"
  },
  "https://github.com/rohitg00/ai-engineering-from-scratch": {
   "pop": 219,
@@ -685,8 +685,8 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 10414,
-  "metric": "♥ 10,414 · 379K 다운로드"
+  "pop": 10572,
+  "metric": "♥ 10,572 · 404K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "pop": 3871,
@@ -721,8 +721,8 @@
   "metric": "★ 1,750"
  },
  "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
-  "pop": 4200,
-  "metric": "♥ 4,200 · 13.8M 다운로드"
+  "pop": 4254,
+  "metric": "♥ 4,254 · 14.5M 다운로드"
  },
  "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
   "pop": 2455,
@@ -777,27 +777,39 @@
   "metric": "★ 500"
  },
  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-  "pop": 3579,
-  "metric": "♥ 3,579 · 67K 다운로드"
+  "pop": 3809,
+  "metric": "♥ 3,809 · 90K 다운로드"
  },
  "https://github.com/danieldaeschle/rusty-teams": {
   "pop": 669,
   "metric": "★ 669"
  },
  "https://github.com/shanraisshan/claude-code-best-practice": {
-  "pop": 1270,
-  "metric": "★ 1,270"
+  "pop": 1179,
+  "metric": "★ 1,179"
  },
  "https://github.com/Zaneris/passenger": {
   "pop": 388,
   "metric": "★ 388"
  },
  "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash": {
-  "pop": 1080,
-  "metric": "♥ 1,080 · 9K 다운로드"
+  "pop": 1137,
+  "metric": "♥ 1,137 · 10K 다운로드"
  },
  "https://github.com/google-gemini/gemini-skills": {
-  "pop": 242,
-  "metric": "★ 242"
+  "pop": 711,
+  "metric": "★ 711"
+ },
+ "https://github.com/Leonxlnx/cinetic": {
+  "pop": 768,
+  "metric": "★ 768"
+ },
+ "https://github.com/unitycatalog/unitycatalog": {
+  "pop": 112,
+  "metric": "★ 112"
+ },
+ "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
+  "pop": 1455,
+  "metric": "♥ 1,455 · 6K 다운로드"
  }
 }
