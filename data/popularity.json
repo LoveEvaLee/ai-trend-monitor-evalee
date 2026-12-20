@@ -1,5 +1,5 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-19 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-20 · URL별 최신값",
  "https://github.com/affaan-m/ECC": {
   "pop": 987,
   "metric": "★ 987"
@@ -685,8 +685,8 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 10572,
-  "metric": "♥ 10,572 · 404K 다운로드"
+  "pop": 10730,
+  "metric": "♥ 10,730 · 424K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "pop": 3871,
@@ -777,8 +777,8 @@
   "metric": "★ 500"
  },
  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-  "pop": 3809,
-  "metric": "♥ 3,809 · 90K 다운로드"
+  "pop": 4062,
+  "metric": "♥ 4,062 · 110K 다운로드"
  },
  "https://github.com/danieldaeschle/rusty-teams": {
   "pop": 669,
@@ -801,15 +801,39 @@
   "metric": "★ 711"
  },
  "https://github.com/Leonxlnx/cinetic": {
-  "pop": 768,
-  "metric": "★ 768"
+  "pop": 1319,
+  "metric": "★ 1,319"
  },
  "https://github.com/unitycatalog/unitycatalog": {
   "pop": 112,
   "metric": "★ 112"
  },
  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
-  "pop": 1455,
-  "metric": "♥ 1,455 · 6K 다운로드"
+  "pop": 1741,
+  "metric": "♥ 1,741 · 16K 다운로드"
+ },
+ "https://github.com/sickn33/agentic-awesome-skills": {
+  "pop": 83,
+  "metric": "★ 83"
+ },
+ "https://github.com/HiveForensics-AI/knolo-core": {
+  "pop": 12,
+  "metric": "★ 12"
+ },
+ "https://github.com/fastrepl/anarlog": {
+  "pop": 598,
+  "metric": "★ 598"
+ },
+ "https://github.com/NVIDIA/physicsnemo": {
+  "pop": 305,
+  "metric": "★ 305"
+ },
+ "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B": {
+  "pop": 768,
+  "metric": "♥ 768 · 5K 다운로드"
+ },
+ "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": {
+  "pop": 644,
+  "metric": "♥ 644 · 4K 다운로드"
  }
 }
