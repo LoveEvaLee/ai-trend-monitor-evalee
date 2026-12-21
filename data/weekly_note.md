@@ -1,2 +1,2 @@
-[논문 · 2026-12-20] 오늘은 수집분 24편 중 대부분이 키워드만 우연히 일치한 무관 분야(교육학·나노입자·생태계·스포츠과학 등)였으나, 거버넌스 그룹에서 건진 「Tracing Epistemic Change in Software Interoperability Models and Methods」가 눈에 띈다. LLM 다중 모델(gemini-3.8-flash, gpt-5.4-mini) 간 분류 일치도(κ)와 전문-vs-초록 분석 차이를 정량화한 방법론이 축②(LLM 분류/오류예측, IJHCS) 논문 설계에 참고할 만하다.
-[트렌드 · 2026-12-20] Anthropic이 생물보안 명목으로 Claude의 연구 지원 범위를 좁히자, 과잉 차단 사례(Opus 5.5의 생물학 인접 코드 거부)와 'MIT+NO CLAUDE' 라이선스 같은 개발자 커뮤니티의 반발이 동시에 터진 하루 — AI 안전 정책과 연구 접근성의 긴장이 임계점에 달했다.
+[논문 · 2026-12-21] 오늘의 1픽: 'Functional roles of large language models in subject indexing' — 문헌 11편을 질적 분석해 LLM의 역할을 생성(production)·판단(judgment)·변환(transformation) 3유형으로 정리하고 분류 과정에서 인간-LLM 간 '표상적 권위' 배분 문제를 제기한다. LLM 분류·오류예측 축(IJHCS)에 바로 참고할 만한 프레임워크.
+[트렌드 · 2026-12-21] OpenAI가 유리수체 위 타원곡선에 대한 Birch-Swinnerton-Dyer 랭크 추측을 증명했다고 발표하며, AI가 정수론 최대 난제 중 하나를 직접 풀어낸 사례로 하루종일 화제를 모았다.
