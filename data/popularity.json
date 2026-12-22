@@ -1,45 +1,5 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-21 · URL별 최신값",
- "https://github.com/BuilderIO/agent-native": {
-  "pop": 135,
-  "metric": "★ 135"
- },
- "https://github.com/akitaonrails/ai-memory": {
-  "pop": 666,
-  "metric": "★ 666"
- },
- "https://github.com/zhouxiaoka/autoclip": {
-  "pop": 266,
-  "metric": "★ 266"
- },
- "https://github.com/Crosstalk-Solutions/project-nomad": {
-  "pop": 360,
-  "metric": "★ 360"
- },
- "https://github.com/yynxxxxx/Codex-X": {
-  "pop": 79,
-  "metric": "★ 79"
- },
- "https://huggingface.co/convaiinnovations/laya": {
-  "pop": 5228,
-  "metric": "♥ 5,228 · 12K 다운로드"
- },
- "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf": {
-  "pop": 2131,
-  "metric": "♥ 2,131 · 3.2M 다운로드"
- },
- "https://huggingface.co/Qwen/Qwen-Image-2.1": {
-  "pop": 2898,
-  "metric": "♥ 2,898 · 86K 다운로드"
- },
- "https://huggingface.co/XingChen-AGI/Xing4.0-29B-A4B": {
-  "pop": 1780,
-  "metric": "♥ 1,780 · 45K 다운로드"
- },
- "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash": {
-  "pop": 3524,
-  "metric": "♥ 3,524 · 512K 다운로드"
- },
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-22 · URL별 최신값",
  "https://github.com/agent-substrate/substrate": {
   "pop": 301,
   "metric": "★ 301"
@@ -60,9 +20,29 @@
   "pop": 197,
   "metric": "★ 197"
  },
+ "https://huggingface.co/convaiinnovations/laya": {
+  "pop": 5228,
+  "metric": "♥ 5,228 · 12K 다운로드"
+ },
+ "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf": {
+  "pop": 2131,
+  "metric": "♥ 2,131 · 3.2M 다운로드"
+ },
+ "https://huggingface.co/Qwen/Qwen-Image-2.1": {
+  "pop": 2898,
+  "metric": "♥ 2,898 · 86K 다운로드"
+ },
+ "https://huggingface.co/XingChen-AGI/Xing4.0-29B-A4B": {
+  "pop": 1780,
+  "metric": "♥ 1,780 · 45K 다운로드"
+ },
  "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-GGUF": {
   "pop": 3976,
   "metric": "♥ 3,976 · 2.2M 다운로드"
+ },
+ "https://github.com/BuilderIO/agent-native": {
+  "pop": 135,
+  "metric": "★ 135"
  },
  "https://github.com/obra/superpowers": {
   "pop": 715,
@@ -291,6 +271,10 @@
  "https://github.com/anomalyco/opencode": {
   "pop": 1310,
   "metric": "★ 1,310"
+ },
+ "https://github.com/akitaonrails/ai-memory": {
+  "pop": 666,
+  "metric": "★ 666"
  },
  "https://github.com/Comfy-Org/ComfyUI": {
   "pop": 1201,
@@ -677,8 +661,8 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 10914,
-  "metric": "♥ 10,914 · 439K 다운로드"
+  "pop": 11098,
+  "metric": "♥ 11,098 · 456K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "pop": 3871,
@@ -769,8 +753,8 @@
   "metric": "★ 500"
  },
  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-  "pop": 4299,
-  "metric": "♥ 4,299 · 122K 다운로드"
+  "pop": 4528,
+  "metric": "♥ 4,528 · 134K 다운로드"
  },
  "https://github.com/danieldaeschle/rusty-teams": {
   "pop": 669,
@@ -793,16 +777,16 @@
   "metric": "★ 711"
  },
  "https://github.com/Leonxlnx/cinetic": {
-  "pop": 1368,
-  "metric": "★ 1,368"
+  "pop": 1919,
+  "metric": "★ 1,919"
  },
  "https://github.com/unitycatalog/unitycatalog": {
   "pop": 112,
   "metric": "★ 112"
  },
  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
-  "pop": 1975,
-  "metric": "♥ 1,975 · 20K 다운로드"
+  "pop": 2212,
+  "metric": "♥ 2,212 · 25K 다운로드"
  },
  "https://github.com/sickn33/agentic-awesome-skills": {
   "pop": 83,
@@ -813,20 +797,20 @@
   "metric": "★ 326"
  },
  "https://github.com/fastrepl/anarlog": {
-  "pop": 598,
-  "metric": "★ 598"
+  "pop": 791,
+  "metric": "★ 791"
  },
  "https://github.com/NVIDIA/physicsnemo": {
   "pop": 305,
   "metric": "★ 305"
  },
  "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B": {
-  "pop": 1061,
-  "metric": "♥ 1,061 · 15K 다운로드"
+  "pop": 1307,
+  "metric": "♥ 1,307 · 24K 다운로드"
  },
  "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": {
-  "pop": 729,
-  "metric": "♥ 729 · 6K 다운로드"
+  "pop": 806,
+  "metric": "♥ 806 · 7K 다운로드"
  },
  "https://github.com/1jehuang/jcode": {
   "pop": 180,
@@ -835,5 +819,17 @@
  "https://github.com/antirez/ds4": {
   "pop": 202,
   "metric": "★ 202"
+ },
+ "https://github.com/HKUDS/Vibe-Trading": {
+  "pop": 302,
+  "metric": "★ 302"
+ },
+ "https://github.com/NVIDIA/garak": {
+  "pop": 647,
+  "metric": "★ 647"
+ },
+ "https://github.com/scenario-labs/skills": {
+  "pop": 102,
+  "metric": "★ 102"
  }
 }
