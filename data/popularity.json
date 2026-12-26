@@ -1,24 +1,24 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-25 · URL별 최신값",
- "https://github.com/anthropics/claude-plugins-official": {
-  "pop": 1187,
-  "metric": "★ 1,187"
- },
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-26 · URL별 최신값",
  "https://github.com/vectorize-io/hindsight": {
   "pop": 2541,
   "metric": "★ 2,541"
  },
- "https://github.com/obra/superpowers": {
-  "pop": 715,
-  "metric": "★ 715"
+ "https://github.com/NVIDIA/Model-Optimizer": {
+  "pop": 354,
+  "metric": "★ 354"
  },
  "https://github.com/dream-num/univer": {
   "pop": 1776,
   "metric": "★ 1,776"
  },
- "https://github.com/anthropics/skills": {
-  "pop": 1676,
-  "metric": "★ 1,676"
+ "https://github.com/rohitg00/ai-engineering-from-scratch": {
+  "pop": 219,
+  "metric": "★ 219"
+ },
+ "https://github.com/zhaoxuya520/reverse-skill": {
+  "pop": 409,
+  "metric": "★ 409"
  },
  "https://huggingface.co/convaiinnovations/laya": {
   "pop": 5228,
@@ -39,18 +39,6 @@
  "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf": {
   "pop": 2131,
   "metric": "♥ 2,131 · 3.2M 다운로드"
- },
- "https://github.com/NVIDIA/Model-Optimizer": {
-  "pop": 354,
-  "metric": "★ 354"
- },
- "https://github.com/rohitg00/ai-engineering-from-scratch": {
-  "pop": 219,
-  "metric": "★ 219"
- },
- "https://github.com/zhaoxuya520/reverse-skill": {
-  "pop": 409,
-  "metric": "★ 409"
  },
  "https://github.com/mvschwarz/openrig": {
   "pop": 640,
@@ -83,6 +71,10 @@
  "https://github.com/harry0703/MoneyPrinterTurbo": {
   "pop": 464,
   "metric": "★ 464"
+ },
+ "https://github.com/obra/superpowers": {
+  "pop": 715,
+  "metric": "★ 715"
  },
  "https://huggingface.co/Contrastive-LM/CLM-v0.1-8B": {
   "pop": 665,
@@ -173,8 +165,8 @@
   "metric": "★ 643"
  },
  "https://github.com/alibaba/open-code-review": {
-  "pop": 764,
-  "metric": "★ 764"
+  "pop": 455,
+  "metric": "★ 455"
  },
  "https://github.com/BerriAI/litellm": {
   "pop": 95,
@@ -231,6 +223,10 @@
  "https://github.com/vxcontrol/pentagi": {
   "pop": 1070,
   "metric": "★ 1,070"
+ },
+ "https://github.com/anthropics/claude-plugins-official": {
+  "pop": 1187,
+  "metric": "★ 1,187"
  },
  "https://github.com/ruvnet/ruflo": {
   "pop": 470,
@@ -463,6 +459,10 @@
  "https://github.com/vercel-labs/agent-browser": {
   "pop": 712,
   "metric": "★ 712"
+ },
+ "https://github.com/anthropics/skills": {
+  "pop": 1676,
+  "metric": "★ 1,676"
  },
  "https://github.com/meta/astryx": {
   "pop": 1789,
@@ -733,8 +733,8 @@
   "metric": "★ 500"
  },
  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-  "pop": 4998,
-  "metric": "♥ 4,998 · 195K 다운로드"
+  "pop": 5097,
+  "metric": "♥ 5,097 · 210K 다운로드"
  },
  "https://github.com/danieldaeschle/rusty-teams": {
   "pop": 669,
@@ -765,8 +765,8 @@
   "metric": "★ 112"
  },
  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
-  "pop": 2678,
-  "metric": "♥ 2,678 · 39K 다운로드"
+  "pop": 2777,
+  "metric": "♥ 2,777 · 47K 다운로드"
  },
  "https://github.com/sickn33/agentic-awesome-skills": {
   "pop": 83,
@@ -785,8 +785,8 @@
   "metric": "★ 305"
  },
  "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B": {
-  "pop": 1782,
-  "metric": "♥ 1,782 · 54K 다운로드"
+  "pop": 1923,
+  "metric": "♥ 1,923 · 65K 다운로드"
  },
  "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": {
   "pop": 806,
@@ -825,12 +825,12 @@
   "metric": "★ 851"
  },
  "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
-  "pop": 1018,
-  "metric": "♥ 1,018 · 16K 다운로드"
+  "pop": 1091,
+  "metric": "♥ 1,091 · 19K 다운로드"
  },
  "https://github.com/mlflow/mlflow": {
-  "pop": 14,
-  "metric": "★ 14"
+  "pop": 95,
+  "metric": "★ 95"
  },
  "https://github.com/n8n-io/n8n": {
   "pop": 137,
@@ -841,11 +841,23 @@
   "metric": "★ 1,267"
  },
  "https://github.com/google-gemini/demolab": {
-  "pop": 550,
-  "metric": "★ 550"
+  "pop": 882,
+  "metric": "★ 882"
  },
  "https://github.com/earendil-works/pi": {
   "pop": 424,
   "metric": "★ 424"
+ },
+ "https://github.com/Thysrael/Horizon": {
+  "pop": 1026,
+  "metric": "★ 1,026"
+ },
+ "https://github.com/ccch1mneyyy/dsh-Go": {
+  "pop": 2386,
+  "metric": "★ 2,386"
+ },
+ "https://huggingface.co/zai-org/GLM-5.4": {
+  "pop": 857,
+  "metric": "♥ 857 · 9K 다운로드"
  }
 }
