@@ -1,48 +1,36 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-26 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-27 · URL별 최신값",
  "https://github.com/vectorize-io/hindsight": {
   "pop": 2541,
   "metric": "★ 2,541"
- },
- "https://github.com/NVIDIA/Model-Optimizer": {
-  "pop": 354,
-  "metric": "★ 354"
- },
- "https://github.com/dream-num/univer": {
-  "pop": 1776,
-  "metric": "★ 1,776"
  },
  "https://github.com/rohitg00/ai-engineering-from-scratch": {
   "pop": 219,
   "metric": "★ 219"
  },
- "https://github.com/zhaoxuya520/reverse-skill": {
-  "pop": 409,
-  "metric": "★ 409"
+ "https://github.com/mvschwarz/openrig": {
+  "pop": 640,
+  "metric": "★ 640"
+ },
+ "https://github.com/dream-num/univer": {
+  "pop": 1776,
+  "metric": "★ 1,776"
  },
  "https://huggingface.co/convaiinnovations/laya": {
   "pop": 5228,
   "metric": "♥ 5,228 · 12K 다운로드"
  },
- "https://huggingface.co/Qwen/Qwen-Image-2.1": {
-  "pop": 2898,
-  "metric": "♥ 2,898 · 86K 다운로드"
- },
  "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-GGUF": {
   "pop": 3976,
   "metric": "♥ 3,976 · 2.2M 다운로드"
  },
+ "https://huggingface.co/Qwen/Qwen-Image-2.1": {
+  "pop": 2898,
+  "metric": "♥ 2,898 · 86K 다운로드"
+ },
  "https://huggingface.co/XingChen-AGI/Xing4.0-29B-A4B": {
   "pop": 1780,
   "metric": "♥ 1,780 · 45K 다운로드"
- },
- "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf": {
-  "pop": 2131,
-  "metric": "♥ 2,131 · 3.2M 다운로드"
- },
- "https://github.com/mvschwarz/openrig": {
-  "pop": 640,
-  "metric": "★ 640"
  },
  "https://huggingface.co/Edge0/Audio8-ASR-Infinite": {
   "pop": 1833,
@@ -641,8 +629,8 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 11611,
-  "metric": "♥ 11,611 · 516K 다운로드"
+  "pop": 11832,
+  "metric": "♥ 11,832 · 552K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "pop": 3871,
@@ -733,8 +721,8 @@
   "metric": "★ 500"
  },
  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-  "pop": 5097,
-  "metric": "♥ 5,097 · 210K 다운로드"
+  "pop": 5204,
+  "metric": "♥ 5,204 · 222K 다운로드"
  },
  "https://github.com/danieldaeschle/rusty-teams": {
   "pop": 669,
@@ -765,8 +753,8 @@
   "metric": "★ 112"
  },
  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
-  "pop": 2777,
-  "metric": "♥ 2,777 · 47K 다운로드"
+  "pop": 2848,
+  "metric": "♥ 2,848 · 50K 다운로드"
  },
  "https://github.com/sickn33/agentic-awesome-skills": {
   "pop": 83,
@@ -785,8 +773,8 @@
   "metric": "★ 305"
  },
  "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B": {
-  "pop": 1923,
-  "metric": "♥ 1,923 · 65K 다운로드"
+  "pop": 2027,
+  "metric": "♥ 2,027 · 75K 다운로드"
  },
  "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": {
   "pop": 806,
@@ -821,8 +809,8 @@
   "metric": "★ 568"
  },
  "https://github.com/kalil0321/reverse-api-engineer": {
-  "pop": 851,
-  "metric": "★ 851"
+  "pop": 1377,
+  "metric": "★ 1,377"
  },
  "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
   "pop": 1091,
@@ -837,8 +825,8 @@
   "metric": "★ 137"
  },
  "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": {
-  "pop": 1267,
-  "metric": "★ 1,267"
+  "pop": 1280,
+  "metric": "★ 1,280"
  },
  "https://github.com/google-gemini/demolab": {
   "pop": 882,
@@ -849,15 +837,23 @@
   "metric": "★ 424"
  },
  "https://github.com/Thysrael/Horizon": {
-  "pop": 1026,
-  "metric": "★ 1,026"
+  "pop": 1295,
+  "metric": "★ 1,295"
  },
  "https://github.com/ccch1mneyyy/dsh-Go": {
   "pop": 2386,
   "metric": "★ 2,386"
  },
  "https://huggingface.co/zai-org/GLM-5.4": {
-  "pop": 857,
-  "metric": "♥ 857 · 9K 다운로드"
+  "pop": 945,
+  "metric": "♥ 945 · 12K 다운로드"
+ },
+ "https://github.com/0x0funky/agent-sprite-forge": {
+  "pop": 519,
+  "metric": "★ 519"
+ },
+ "https://github.com/anthropics/claude-code-action": {
+  "pop": 251,
+  "metric": "★ 251"
  }
 }
