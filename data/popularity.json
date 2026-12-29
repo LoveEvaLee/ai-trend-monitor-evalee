@@ -1,48 +1,44 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-28 · URL별 최신값",
- "https://github.com/vectorize-io/hindsight": {
-  "pop": 2541,
-  "metric": "★ 2,541"
- },
- "https://github.com/mvschwarz/openrig": {
-  "pop": 640,
-  "metric": "★ 640"
- },
- "https://github.com/dream-num/univer": {
-  "pop": 1776,
-  "metric": "★ 1,776"
- },
- "https://huggingface.co/convaiinnovations/laya": {
-  "pop": 5228,
-  "metric": "♥ 5,228 · 12K 다운로드"
- },
- "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-GGUF": {
-  "pop": 3976,
-  "metric": "♥ 3,976 · 2.2M 다운로드"
- },
- "https://huggingface.co/Edge0/Audio8-ASR-Infinite": {
-  "pop": 1833,
-  "metric": "♥ 1,833 · 27K 다운로드"
- },
- "https://huggingface.co/Qwen/Qwen-Image-2.1": {
-  "pop": 2898,
-  "metric": "♥ 2,898 · 86K 다운로드"
- },
- "https://huggingface.co/XingChen-AGI/TeleOCR": {
-  "pop": 1218,
-  "metric": "♥ 1,218 · 32K 다운로드"
- },
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-29 · URL별 최신값",
  "https://github.com/NVIDIA/OpenShell": {
   "pop": 893,
   "metric": "★ 893"
+ },
+ "https://github.com/vectorize-io/hindsight": {
+  "pop": 2541,
+  "metric": "★ 2,541"
  },
  "https://github.com/t8y2/dbx": {
   "pop": 349,
   "metric": "★ 349"
  },
+ "https://github.com/mvschwarz/openrig": {
+  "pop": 640,
+  "metric": "★ 640"
+ },
  "https://github.com/rohitg00/ai-engineering-from-scratch": {
   "pop": 219,
   "metric": "★ 219"
+ },
+ "https://huggingface.co/convaiinnovations/laya": {
+  "pop": 5228,
+  "metric": "♥ 5,228 · 12K 다운로드"
+ },
+ "https://huggingface.co/Edge0/Audio8-ASR-Infinite": {
+  "pop": 1833,
+  "metric": "♥ 1,833 · 27K 다운로드"
+ },
+ "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-GGUF": {
+  "pop": 3976,
+  "metric": "♥ 3,976 · 2.2M 다운로드"
+ },
+ "https://huggingface.co/XingChen-AGI/TeleOCR": {
+  "pop": 1218,
+  "metric": "♥ 1,218 · 32K 다운로드"
+ },
+ "https://huggingface.co/Qwen/Qwen-Image-2.1": {
+  "pop": 2898,
+  "metric": "♥ 2,898 · 86K 다운로드"
  },
  "https://github.com/mksglu/context-mode": {
   "pop": 970,
@@ -524,6 +520,10 @@
   "pop": 3118,
   "metric": "♥ 3,118 · 1.7M 다운로드"
  },
+ "https://github.com/dream-num/univer": {
+  "pop": 1776,
+  "metric": "★ 1,776"
+ },
  "https://github.com/ag-ui-protocol/ag-ui": {
   "pop": 91,
   "metric": "★ 91"
@@ -625,8 +625,8 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 11969,
-  "metric": "♥ 11,969 · 568K 다운로드"
+  "pop": 12135,
+  "metric": "♥ 12,135 · 583K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "pop": 3871,
@@ -669,8 +669,8 @@
   "metric": "♥ 2,455 · 5.5M 다운로드"
  },
  "https://github.com/BitterSecurity/Decepticon": {
-  "pop": 1432,
-  "metric": "★ 1,432"
+  "pop": 1547,
+  "metric": "★ 1,547"
  },
  "https://github.com/hindsightai/hindsight": {
   "pop": 1563,
@@ -749,8 +749,8 @@
   "metric": "★ 112"
  },
  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
-  "pop": 2958,
-  "metric": "♥ 2,958 · 52K 다운로드"
+  "pop": 3061,
+  "metric": "♥ 3,061 · 55K 다운로드"
  },
  "https://github.com/sickn33/agentic-awesome-skills": {
   "pop": 83,
@@ -769,8 +769,8 @@
   "metric": "★ 305"
  },
  "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B": {
-  "pop": 2164,
-  "metric": "♥ 2,164 · 84K 다운로드"
+  "pop": 2279,
+  "metric": "♥ 2,279 · 91K 다운로드"
  },
  "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": {
   "pop": 806,
@@ -833,20 +833,20 @@
   "metric": "★ 424"
  },
  "https://github.com/Thysrael/Horizon": {
-  "pop": 1578,
-  "metric": "★ 1,578"
+  "pop": 1851,
+  "metric": "★ 1,851"
  },
  "https://github.com/ccch1mneyyy/dsh-Go": {
   "pop": 2386,
   "metric": "★ 2,386"
  },
  "https://huggingface.co/zai-org/GLM-5.4": {
-  "pop": 1058,
-  "metric": "♥ 1,058 · 14K 다운로드"
+  "pop": 1196,
+  "metric": "♥ 1,196 · 16K 다운로드"
  },
  "https://github.com/0x0funky/agent-sprite-forge": {
-  "pop": 770,
-  "metric": "★ 770"
+  "pop": 1490,
+  "metric": "★ 1,490"
  },
  "https://github.com/anthropics/claude-code-action": {
   "pop": 251,
@@ -859,5 +859,17 @@
  "https://github.com/opendatalab/MinerU": {
   "pop": 962,
   "metric": "★ 962"
+ },
+ "https://github.com/thisnick/agent-wechat": {
+  "pop": 873,
+  "metric": "★ 873"
+ },
+ "https://github.com/lusor-ai/lusor": {
+  "pop": 922,
+  "metric": "★ 922"
+ },
+ "https://huggingface.co/TelegramMessenger/TinyASR": {
+  "pop": 1095,
+  "metric": "♥ 1,095"
  }
 }
