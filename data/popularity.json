@@ -1,5 +1,9 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-30 · URL별 최신값",
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-31 · URL별 최신값",
+ "https://github.com/DietrichGebert/ponytail": {
+  "pop": 1323,
+  "metric": "★ 1,323"
+ },
  "https://github.com/NVIDIA/OpenShell": {
   "pop": 893,
   "metric": "★ 893"
@@ -8,21 +12,13 @@
   "pop": 640,
   "metric": "★ 640"
  },
+ "https://github.com/obra/superpowers": {
+  "pop": 715,
+  "metric": "★ 715"
+ },
  "https://github.com/mksglu/context-mode": {
   "pop": 970,
   "metric": "★ 970"
- },
- "https://github.com/DietrichGebert/ponytail": {
-  "pop": 1323,
-  "metric": "★ 1,323"
- },
- "https://github.com/harry0703/MoneyPrinterTurbo": {
-  "pop": 464,
-  "metric": "★ 464"
- },
- "https://huggingface.co/Edge0/Audio8-ASR-Infinite": {
-  "pop": 1833,
-  "metric": "♥ 1,833 · 27K 다운로드"
  },
  "https://huggingface.co/convaiinnovations/laya": {
   "pop": 5228,
@@ -40,10 +36,6 @@
   "pop": 2898,
   "metric": "♥ 2,898 · 86K 다운로드"
  },
- "https://github.com/obra/superpowers": {
-  "pop": 715,
-  "metric": "★ 715"
- },
  "https://huggingface.co/Contrastive-LM/CLM-v0.1-8B": {
   "pop": 665,
   "metric": "♥ 665 · 3K 다운로드"
@@ -53,8 +45,8 @@
   "metric": "★ 1,925"
  },
  "https://github.com/pbakaus/impeccable": {
-  "pop": 1339,
-  "metric": "★ 1,339"
+  "pop": 1077,
+  "metric": "★ 1,077"
  },
  "https://huggingface.co/Cloudflare/clef": {
   "pop": 2089,
@@ -613,8 +605,8 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 12298,
-  "metric": "♥ 12,298 · 601K 다운로드"
+  "pop": 12482,
+  "metric": "♥ 12,482 · 620K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "pop": 3871,
@@ -661,8 +653,8 @@
   "metric": "♥ 2,455 · 5.5M 다운로드"
  },
  "https://github.com/BitterSecurity/Decepticon": {
-  "pop": 2514,
-  "metric": "★ 2,514"
+  "pop": 2028,
+  "metric": "★ 2,028"
  },
  "https://github.com/hindsightai/hindsight": {
   "pop": 1563,
@@ -833,12 +825,12 @@
   "metric": "★ 2,386"
  },
  "https://huggingface.co/zai-org/GLM-5.4": {
-  "pop": 1319,
-  "metric": "♥ 1,319 · 20K 다운로드"
+  "pop": 1418,
+  "metric": "♥ 1,418 · 23K 다운로드"
  },
  "https://github.com/0x0funky/agent-sprite-forge": {
-  "pop": 2028,
-  "metric": "★ 2,028"
+  "pop": 2252,
+  "metric": "★ 2,252"
  },
  "https://github.com/anthropics/claude-code-action": {
   "pop": 251,
@@ -853,23 +845,31 @@
   "metric": "★ 962"
  },
  "https://github.com/thisnick/agent-wechat": {
-  "pop": 1875,
-  "metric": "★ 1,875"
+  "pop": 978,
+  "metric": "★ 978"
  },
  "https://github.com/lusor-ai/lusor": {
   "pop": 922,
   "metric": "★ 922"
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
-  "pop": 1904,
-  "metric": "♥ 1,904"
+  "pop": 3045,
+  "metric": "♥ 3,045"
  },
  "https://github.com/shinyobjectz/raea": {
   "pop": 222,
   "metric": "★ 222"
  },
  "https://huggingface.co/FermionResearch/Neutrino-2": {
-  "pop": 1008,
-  "metric": "♥ 1,008 · 17K 다운로드"
+  "pop": 1157,
+  "metric": "♥ 1,157 · 19K 다운로드"
+ },
+ "https://github.com/infiniflow/ragflow": {
+  "pop": 626,
+  "metric": "★ 626"
+ },
+ "https://huggingface.co/openbmb/MiniCPM-o-5_5": {
+  "pop": 718,
+  "metric": "♥ 718 · 702 다운로드"
  }
 }
