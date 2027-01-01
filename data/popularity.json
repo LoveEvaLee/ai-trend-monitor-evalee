@@ -1,56 +1,40 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2026-12-31 · URL별 최신값",
- "https://github.com/DietrichGebert/ponytail": {
-  "pop": 1323,
-  "metric": "★ 1,323"
- },
- "https://github.com/NVIDIA/OpenShell": {
-  "pop": 893,
-  "metric": "★ 893"
- },
- "https://github.com/mvschwarz/openrig": {
-  "pop": 640,
-  "metric": "★ 640"
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2027-01-01 · URL별 최신값",
+ "https://github.com/Panniantong/Agent-Reach": {
+  "pop": 1925,
+  "metric": "★ 1,925"
  },
  "https://github.com/obra/superpowers": {
   "pop": 715,
   "metric": "★ 715"
  },
- "https://github.com/mksglu/context-mode": {
-  "pop": 970,
-  "metric": "★ 970"
- },
- "https://huggingface.co/convaiinnovations/laya": {
-  "pop": 5228,
-  "metric": "♥ 5,228 · 12K 다운로드"
- },
- "https://huggingface.co/XingChen-AGI/TeleOCR": {
-  "pop": 1218,
-  "metric": "♥ 1,218 · 32K 다운로드"
- },
- "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-GGUF": {
-  "pop": 3976,
-  "metric": "♥ 3,976 · 2.2M 다운로드"
- },
- "https://huggingface.co/Qwen/Qwen-Image-2.1": {
-  "pop": 2898,
-  "metric": "♥ 2,898 · 86K 다운로드"
- },
- "https://huggingface.co/Contrastive-LM/CLM-v0.1-8B": {
-  "pop": 665,
-  "metric": "♥ 665 · 3K 다운로드"
- },
- "https://github.com/Panniantong/Agent-Reach": {
-  "pop": 1925,
-  "metric": "★ 1,925"
+ "https://github.com/DietrichGebert/ponytail": {
+  "pop": 1323,
+  "metric": "★ 1,323"
  },
  "https://github.com/pbakaus/impeccable": {
   "pop": 1077,
   "metric": "★ 1,077"
  },
+ "https://github.com/NVIDIA/OpenShell": {
+  "pop": 893,
+  "metric": "★ 893"
+ },
+ "https://huggingface.co/convaiinnovations/laya": {
+  "pop": 5228,
+  "metric": "♥ 5,228 · 12K 다운로드"
+ },
+ "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-GGUF": {
+  "pop": 3976,
+  "metric": "♥ 3,976 · 2.2M 다운로드"
+ },
  "https://huggingface.co/Cloudflare/clef": {
   "pop": 2089,
   "metric": "♥ 2,089 · 15K 다운로드"
+ },
+ "https://huggingface.co/Contrastive-LM/CLM-v0.1-8B": {
+  "pop": 665,
+  "metric": "♥ 665 · 3K 다운로드"
  },
  "https://huggingface.co/Lightricks/LTX-2.5": {
   "pop": 13970,
@@ -63,6 +47,10 @@
  "https://github.com/thedotmack/claude-mem": {
   "pop": 1165,
   "metric": "★ 1,165"
+ },
+ "https://huggingface.co/Qwen/Qwen-Image-2.1": {
+  "pop": 2898,
+  "metric": "♥ 2,898 · 86K 다운로드"
  },
  "https://github.com/coreyhaines31/marketingskills": {
   "pop": 270,
@@ -147,6 +135,10 @@
  "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo": {
   "pop": 942,
   "metric": "♥ 942 · 17K 다운로드"
+ },
+ "https://github.com/mksglu/context-mode": {
+  "pop": 970,
+  "metric": "★ 970"
  },
  "https://github.com/open-webui/open-webui": {
   "pop": 142,
@@ -605,8 +597,8 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 12482,
-  "metric": "♥ 12,482 · 620K 다운로드"
+  "pop": 12668,
+  "metric": "♥ 12,668 · 640K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "pop": 3871,
@@ -689,8 +681,8 @@
   "metric": "★ 1,068"
  },
  "https://github.com/KeygraphHQ/shannon": {
-  "pop": 672,
-  "metric": "★ 672"
+  "pop": 178,
+  "metric": "★ 178"
  },
  "https://github.com/heygen-com/hyperframes": {
   "pop": 2126,
@@ -829,8 +821,8 @@
   "metric": "♥ 1,418 · 23K 다운로드"
  },
  "https://github.com/0x0funky/agent-sprite-forge": {
-  "pop": 2252,
-  "metric": "★ 2,252"
+  "pop": 1251,
+  "metric": "★ 1,251"
  },
  "https://github.com/anthropics/claude-code-action": {
   "pop": 251,
@@ -841,8 +833,8 @@
   "metric": "★ 679"
  },
  "https://github.com/opendatalab/MinerU": {
-  "pop": 962,
-  "metric": "★ 962"
+  "pop": 971,
+  "metric": "★ 971"
  },
  "https://github.com/thisnick/agent-wechat": {
   "pop": 978,
@@ -853,23 +845,31 @@
   "metric": "★ 922"
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
-  "pop": 3045,
-  "metric": "♥ 3,045"
+  "pop": 3724,
+  "metric": "♥ 3,724"
  },
  "https://github.com/shinyobjectz/raea": {
-  "pop": 222,
-  "metric": "★ 222"
+  "pop": 430,
+  "metric": "★ 430"
  },
  "https://huggingface.co/FermionResearch/Neutrino-2": {
-  "pop": 1157,
-  "metric": "♥ 1,157 · 19K 다운로드"
+  "pop": 1239,
+  "metric": "♥ 1,239 · 21K 다운로드"
  },
  "https://github.com/infiniflow/ragflow": {
   "pop": 626,
   "metric": "★ 626"
  },
  "https://huggingface.co/openbmb/MiniCPM-o-5_5": {
-  "pop": 718,
-  "metric": "♥ 718 · 702 다운로드"
+  "pop": 948,
+  "metric": "♥ 948 · 3K 다운로드"
+ },
+ "https://github.com/hatchet-dev/hatchet": {
+  "pop": 22,
+  "metric": "★ 22"
+ },
+ "https://huggingface.co/sand-ai/MAGI-2": {
+  "pop": 680,
+  "metric": "♥ 680 · 2K 다운로드"
  }
 }
