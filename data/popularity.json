@@ -1,13 +1,5 @@
 {
- "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2027-01-01 · URL별 최신값",
- "https://github.com/Panniantong/Agent-Reach": {
-  "pop": 1925,
-  "metric": "★ 1,925"
- },
- "https://github.com/obra/superpowers": {
-  "pop": 715,
-  "metric": "★ 715"
- },
+ "_comment": "아르고스 랭킹(_data/rankings)에서 자동 생성 · 2027-01-02 · URL별 최신값",
  "https://github.com/DietrichGebert/ponytail": {
   "pop": 1323,
   "metric": "★ 1,323"
@@ -16,9 +8,21 @@
   "pop": 1077,
   "metric": "★ 1,077"
  },
- "https://github.com/NVIDIA/OpenShell": {
-  "pop": 893,
-  "metric": "★ 893"
+ "https://github.com/affaan-m/ECC": {
+  "pop": 987,
+  "metric": "★ 987"
+ },
+ "https://github.com/Panniantong/Agent-Reach": {
+  "pop": 1925,
+  "metric": "★ 1,925"
+ },
+ "https://github.com/thedotmack/claude-mem": {
+  "pop": 1165,
+  "metric": "★ 1,165"
+ },
+ "https://huggingface.co/Cloudflare/clef": {
+  "pop": 2089,
+  "metric": "♥ 2,089 · 15K 다운로드"
  },
  "https://huggingface.co/convaiinnovations/laya": {
   "pop": 5228,
@@ -28,25 +32,9 @@
   "pop": 3976,
   "metric": "♥ 3,976 · 2.2M 다운로드"
  },
- "https://huggingface.co/Cloudflare/clef": {
-  "pop": 2089,
-  "metric": "♥ 2,089 · 15K 다운로드"
- },
- "https://huggingface.co/Contrastive-LM/CLM-v0.1-8B": {
-  "pop": 665,
-  "metric": "♥ 665 · 3K 다운로드"
- },
  "https://huggingface.co/Lightricks/LTX-2.5": {
   "pop": 13970,
   "metric": "♥ 13,970 · 3.1M 다운로드"
- },
- "https://github.com/affaan-m/ECC": {
-  "pop": 987,
-  "metric": "★ 987"
- },
- "https://github.com/thedotmack/claude-mem": {
-  "pop": 1165,
-  "metric": "★ 1,165"
  },
  "https://huggingface.co/Qwen/Qwen-Image-2.1": {
   "pop": 2898,
@@ -180,6 +168,10 @@
   "pop": 1187,
   "metric": "★ 1,187"
  },
+ "https://github.com/obra/superpowers": {
+  "pop": 715,
+  "metric": "★ 715"
+ },
  "https://github.com/ruvnet/ruflo": {
   "pop": 470,
   "metric": "★ 470"
@@ -255,6 +247,10 @@
  "https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base": {
   "pop": 485,
   "metric": "♥ 485 · 5K 다운로드"
+ },
+ "https://github.com/NVIDIA/OpenShell": {
+  "pop": 893,
+  "metric": "★ 893"
  },
  "https://github.com/SnailSploit/Claude-Red": {
   "pop": 209,
@@ -529,8 +525,8 @@
   "metric": "♥ 492 · 30K 다운로드"
  },
  "https://github.com/NVIDIA/SkillEvaluator": {
-  "pop": 323,
-  "metric": "★ 323"
+  "pop": 153,
+  "metric": "★ 153"
  },
  "https://github.com/google-research/paper-orchestra": {
   "pop": 1529,
@@ -597,8 +593,8 @@
   "metric": "★ 582"
  },
  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
-  "pop": 12668,
-  "metric": "♥ 12,668 · 640K 다운로드"
+  "pop": 12841,
+  "metric": "♥ 12,841 · 658K 다운로드"
  },
  "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": {
   "pop": 3871,
@@ -609,8 +605,8 @@
   "metric": "★ 307"
  },
  "https://github.com/unslothai/unsloth": {
-  "pop": 344,
-  "metric": "★ 344"
+  "pop": 244,
+  "metric": "★ 244"
  },
  "https://github.com/Niko1221/Strata": {
   "pop": 2847,
@@ -681,8 +677,8 @@
   "metric": "★ 1,068"
  },
  "https://github.com/KeygraphHQ/shannon": {
-  "pop": 178,
-  "metric": "★ 178"
+  "pop": 450,
+  "metric": "★ 450"
  },
  "https://github.com/heygen-com/hyperframes": {
   "pop": 2126,
@@ -845,8 +841,8 @@
   "metric": "★ 922"
  },
  "https://huggingface.co/TelegramMessenger/TinyASR": {
-  "pop": 3724,
-  "metric": "♥ 3,724"
+  "pop": 4190,
+  "metric": "♥ 4,190 · 284K 다운로드"
  },
  "https://github.com/shinyobjectz/raea": {
   "pop": 430,
@@ -861,15 +857,23 @@
   "metric": "★ 626"
  },
  "https://huggingface.co/openbmb/MiniCPM-o-5_5": {
-  "pop": 948,
-  "metric": "♥ 948 · 3K 다운로드"
+  "pop": 1074,
+  "metric": "♥ 1,074 · 6K 다운로드"
  },
  "https://github.com/hatchet-dev/hatchet": {
-  "pop": 22,
-  "metric": "★ 22"
+  "pop": 313,
+  "metric": "★ 313"
  },
  "https://huggingface.co/sand-ai/MAGI-2": {
-  "pop": 680,
-  "metric": "♥ 680 · 2K 다운로드"
+  "pop": 742,
+  "metric": "♥ 742 · 3K 다운로드"
+ },
+ "https://github.com/t8y2/motty": {
+  "pop": 160,
+  "metric": "★ 160"
+ },
+ "https://huggingface.co/neuphonic/neutts-mini-1": {
+  "pop": 1086,
+  "metric": "♥ 1,086 · 25K 다운로드"
  }
 }
